@@ -1,0 +1,1499 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IV Sensual Boutique - Chá de Lingerie Inesquecível</title>
+    <meta name="description" content="Transforme seu Chá de Lingerie em uma experiência inesquecível. 17 anos de experiência, empresa 5 estrelas. Reserve agora!">
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;600;700;800;900&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+    * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    }
+
+    :root {
+    --primary: #931F32;
+    --secondary: #D4426B;
+    --accent: #F792A2;
+    --light: #F9E8E7;
+    --dark: #2d1b1f;
+    }
+
+    body {
+    font-family: 'Poppins', sans-serif;
+    color: var(--dark);
+    overflow-x: hidden;
+    background: #fff;
+    }
+
+    html {
+    scroll-behavior: smooth;
+    }
+
+    /* Navbar Premium */
+    .navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: rgba(147, 31, 50, 0.98);
+    backdrop-filter: blur(20px);
+    padding: 15px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 1000;
+    box-shadow: 0 4px 30px rgba(0,0,0,0.2);
+    transition: all 0.3s ease;
+    }
+
+    .navbar.scrolled {
+    padding: 12px 60px;
+    background: rgba(147, 31, 50, 1);
+    }
+
+    .nav-brand {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    color: white;
+    text-decoration: none;
+    }
+
+    .nav-logo-img {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+    transition: all 0.3s ease;
+    filter: brightness(0) invert(1);
+    }
+
+    .nav-logo-img:hover {
+    transform: rotate(15deg) scale(1.1);
+    }
+
+    .nav-brand-text {
+    font-family: 'Raleway', sans-serif;
+    font-weight: 900;
+    font-size: 1.6em;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    }
+
+    .nav-actions {
+    display: flex;
+    gap: 25px;
+    align-items: center;
+    }
+
+    .nav-cta {
+    background: white;
+    color: var(--primary);
+    padding: 12px 30px;
+    border-radius: 50px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    font-size: 0.95em;
+    letter-spacing: 0.5px;
+    }
+
+    .nav-cta:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(255,255,255,0.3);
+    }
+
+    .nav-social {
+    display: flex;
+    gap: 15px;
+    }
+
+    .nav-social a {
+    color: white;
+    font-size: 1.4em;
+    transition: all 0.3s ease;
+    }
+
+    .nav-social a:hover {
+    color: var(--accent);
+    transform: scale(1.2);
+    }
+
+    /* Hero Section - Cinematográfico */
+    .hero {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, rgba(147, 31, 50, 0.95), rgba(212, 66, 107, 0.9)), 
+    url('https://images.unsplash.com/photo-1519671482749-fd09be7ccebf?w=1920&q=80') center/cover;
+    color: white;
+    text-align: center;
+    padding: 120px 40px 80px;
+    overflow: hidden;
+    }
+
+    .hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: radial-gradient(circle at 30% 50%, rgba(255,255,255,0.1) 0%, transparent 60%);
+    animation: shimmer 8s ease-in-out infinite;
+    }
+
+    @keyframes shimmer {
+    0%, 100% { opacity: 0.3; }
+    50% { opacity: 0.6; }
+    }
+
+    .hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 1100px;
+    }
+
+    .hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    background: rgba(255,255,255,0.25);
+    backdrop-filter: blur(10px);
+    padding: 14px 35px;
+    border-radius: 50px;
+    font-size: 0.95em;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 35px;
+    border: 2px solid rgba(255,255,255,0.4);
+    animation: fadeInDown 1s ease;
+    }
+
+    .emoji-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 35px;
+    height: 35px;
+    background: rgba(255,255,255,0.3);
+    border-radius: 50%;
+    font-size: 1.2em;
+    }
+
+    @keyframes fadeInDown {
+    from { opacity: 0; transform: translateY(-40px); }
+    to { opacity: 1; transform: translateY(0); }
+    }
+
+    .hero h1 {
+    font-family: 'Raleway', sans-serif;
+    font-size: 5em;
+    font-weight: 900;
+    line-height: 1.1;
+    margin-bottom: 35px;
+    text-shadow: 0 6px 30px rgba(0,0,0,0.4);
+    animation: fadeInUp 1s ease 0.3s both;
+    }
+
+    @keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(40px); }
+    to { opacity: 1; transform: translateY(0); }
+    }
+
+    .hero-subtitle {
+    font-size: 1.6em;
+    font-weight: 300;
+    line-height: 1.7;
+    margin-bottom: 50px;
+    max-width: 850px;
+    margin-left: auto;
+    margin-right: auto;
+    animation: fadeInUp 1s ease 0.5s both;
+    }
+
+    .hero-cta-group {
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+    flex-wrap: wrap;
+    animation: fadeInUp 1s ease 0.7s both;
+    }
+
+    .hero-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 15px;
+    background: white;
+    color: var(--primary);
+    padding: 22px 50px;
+    font-size: 1.25em;
+    font-weight: 800;
+    font-family: 'Raleway', sans-serif;
+    text-decoration: none;
+    border-radius: 60px;
+    box-shadow: 0 15px 50px rgba(0,0,0,0.4);
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    }
+
+    .hero-cta:hover {
+    transform: translateY(-8px) scale(1.05);
+    box-shadow: 0 25px 70px rgba(0,0,0,0.5);
+    }
+
+    .hero-cta.secondary {
+    background: transparent;
+    color: white;
+    border: 3px solid white;
+    }
+
+    .hero-cta.secondary:hover {
+    background: white;
+    color: var(--primary);
+    }
+
+    /* Instagram CTA Section */
+    .instagram-section {
+    background: linear-gradient(135deg, #833AB4 0%, #FD1D1D 50%, #F77737 100%);
+    padding: 80px 40px;
+    text-align: center;
+    color: white;
+    position: relative;
+    overflow: hidden;
+    }
+
+    .instagram-section::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 70%);
+    animation: rotate 20s linear infinite;
+    }
+
+    @keyframes rotate {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+    }
+
+    .instagram-content {
+    position: relative;
+    z-index: 2;
+    max-width: 900px;
+    margin: 0 auto;
+    }
+
+    .instagram-icon {
+    font-size: 5em;
+    margin-bottom: 25px;
+    animation: pulse 2s ease-in-out infinite;
+    }
+
+    @keyframes pulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+    }
+
+    .instagram-content h2 {
+    font-family: 'Raleway', sans-serif;
+    font-size: 3.5em;
+    font-weight: 900;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    }
+
+    .instagram-content p {
+    font-size: 1.4em;
+    margin-bottom: 35px;
+    font-weight: 300;
+    }
+
+    .instagram-handle {
+    font-size: 2em;
+    font-weight: 800;
+    font-family: 'Raleway', sans-serif;
+    margin-bottom: 35px;
+    letter-spacing: 2px;
+    }
+
+    .instagram-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 15px;
+    background: white;
+    color: #833AB4;
+    padding: 20px 50px;
+    font-size: 1.3em;
+    font-weight: 800;
+    font-family: 'Raleway', sans-serif;
+    text-decoration: none;
+    border-radius: 60px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+    transition: all 0.4s ease;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    }
+
+    .instagram-cta:hover {
+    transform: translateY(-8px) scale(1.05);
+    box-shadow: 0 20px 60px rgba(0,0,0,0.4);
+    }
+
+    /* Sobre Section com Imagem */
+    .sobre-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    min-height: 700px;
+    align-items: center;
+    }
+
+    .sobre-image {
+    background: linear-gradient(135deg, rgba(147, 31, 50, 0.8), rgba(212, 66, 107, 0.8)), 
+    url('https://images.unsplash.com/photo-1522673607200-164d1b6ce486?w=1200&q=80') center/cover;
+    height: 100%;
+    position: relative;
+    }
+
+    .sobre-content {
+    padding: 80px 60px;
+    background: var(--light);
+    }
+
+    .section-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    background: linear-gradient(135deg, var(--secondary), var(--accent));
+    color: white;
+    padding: 10px 25px;
+    border-radius: 50px;
+    font-size: 0.85em;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 25px;
+    }
+
+    .emoji-label {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    background: rgba(255,255,255,0.3);
+    border-radius: 50%;
+    font-size: 1em;
+    }
+
+    .sobre-content h2 {
+    font-family: 'Raleway', sans-serif;
+    font-size: 3.5em;
+    font-weight: 900;
+    color: var(--primary);
+    margin-bottom: 30px;
+    line-height: 1.2;
+    }
+
+    .sobre-content p {
+    font-size: 1.2em;
+    line-height: 1.9;
+    color: #555;
+    margin-bottom: 25px;
+    }
+
+    .sobre-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-top: 40px;
+    }
+
+    .stat-item {
+    text-align: center;
+    }
+
+    .stat-number {
+    font-family: 'Raleway', sans-serif;
+    font-size: 3em;
+    font-weight: 900;
+    color: var(--secondary);
+    display: block;
+    }
+
+    .stat-label {
+    font-size: 0.95em;
+    color: #666;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    }
+
+    /* Experiências Section */
+    .experiencias-section {
+    padding: 120px 60px;
+    background: white;
+    }
+
+    .section-header {
+    text-align: center;
+    margin-bottom: 80px;
+    }
+
+    .section-header .section-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    }
+
+    .section-header h2 {
+    font-family: 'Raleway', sans-serif;
+    font-size: 4em;
+    font-weight: 900;
+    color: var(--primary);
+    margin-bottom: 25px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    }
+
+    .section-header p {
+    font-size: 1.4em;
+    color: #666;
+    font-weight: 300;
+    max-width: 800px;
+    margin: 0 auto;
+    }
+
+    .experiencias-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    max-width: 1400px;
+    margin: 0 auto;
+    }
+
+    .exp-card {
+    background: white;
+    border-radius: 25px;
+    overflow: hidden;
+    box-shadow: 0 20px 60px rgba(147, 31, 50, 0.12);
+    transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    position: relative;
+    }
+
+    .exp-card:hover {
+    transform: translateY(-20px);
+    box-shadow: 0 35px 90px rgba(147, 31, 50, 0.25);
+    }
+
+    .exp-card-image {
+    height: 280px;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    overflow: hidden;
+    }
+
+    .exp-card-image::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg, rgba(147, 31, 50, 0.85), rgba(212, 66, 107, 0.85));
+    transition: all 0.4s ease;
+    }
+
+    .exp-card:hover .exp-card-image::before {
+    background: linear-gradient(135deg, rgba(147, 31, 50, 0.7), rgba(212, 66, 107, 0.7));
+    }
+
+    .exp-card-icon {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 5em;
+    z-index: 2;
+    filter: drop-shadow(0 4px 15px rgba(0,0,0,0.3));
+    }
+
+    .exp-card-body {
+    padding: 40px 35px;
+    }
+
+    .exp-card-title {
+    font-family: 'Raleway', sans-serif;
+    font-size: 2em;
+    font-weight: 800;
+    color: var(--primary);
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    }
+
+    .exp-card-description {
+    font-size: 1.05em;
+    line-height: 1.8;
+    color: #666;
+    margin-bottom: 30px;
+    }
+
+    .exp-card-features {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    }
+
+    .exp-card-features li {
+    padding: 12px 0;
+    padding-left: 35px;
+    position: relative;
+    font-size: 0.98em;
+    color: #555;
+    border-bottom: 1px solid #f0f0f0;
+    transition: all 0.3s ease;
+    }
+
+    .exp-card-features li:last-child {
+    border-bottom: none;
+    }
+
+    .exp-card-features li::before {
+    content: '💖';
+    position: absolute;
+    left: 0;
+    font-size: 1.2em;
+    }
+
+    .exp-card-features li:hover {
+    padding-left: 45px;
+    color: var(--secondary);
+    }
+
+    /* Como Funciona Section */
+    .como-funciona {
+    background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+    padding: 120px 60px;
+    color: white;
+    position: relative;
+    overflow: hidden;
+    }
+
+    .como-funciona::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 50%;
+    height: 100%;
+    background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="50" cy="50" r="40" fill="rgba(255,255,255,0.05)"/></svg>');
+    background-size: 120px 120px;
+    opacity: 0.4;
+    }
+
+    .steps-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 50px;
+    max-width: 1400px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 2;
+    }
+
+    .step-item {
+    text-align: center;
+    position: relative;
+    }
+
+    .step-number {
+    width: 80px;
+    height: 80px;
+    background: rgba(255,255,255,0.2);
+    backdrop-filter: blur(10px);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Raleway', sans-serif;
+    font-size: 2.5em;
+    font-weight: 900;
+    margin: 0 auto 25px;
+    border: 3px solid rgba(255,255,255,0.4);
+    transition: all 0.4s ease;
+    }
+
+    .step-item:hover .step-number {
+    background: white;
+    color: var(--primary);
+    transform: scale(1.15);
+    }
+
+    .step-title {
+    font-family: 'Raleway', sans-serif;
+    font-size: 1.5em;
+    font-weight: 800;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    }
+
+    .step-description {
+    font-size: 1.05em;
+    line-height: 1.7;
+    font-weight: 300;
+    opacity: 0.95;
+    }
+
+    /* Depoimentos Section */
+    .depoimentos-section {
+    padding: 120px 60px;
+    background: var(--light);
+    }
+
+    .depoimentos-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    max-width: 1400px;
+    margin: 0 auto;
+    }
+
+    .depoimento-card {
+    background: white;
+    padding: 45px 40px;
+    border-radius: 25px;
+    box-shadow: 0 15px 50px rgba(147, 31, 50, 0.1);
+    position: relative;
+    transition: all 0.4s ease;
+    }
+
+    .depoimento-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 25px 70px rgba(147, 31, 50, 0.2);
+    }
+
+    .depoimento-quote {
+    font-size: 4em;
+    color: var(--accent);
+    opacity: 0.3;
+    position: absolute;
+    top: 20px;
+    left: 30px;
+    font-family: Georgia, serif;
+    }
+
+    .depoimento-text {
+    font-size: 1.1em;
+    line-height: 1.8;
+    color: #555;
+    margin-bottom: 30px;
+    position: relative;
+    z-index: 2;
+    }
+
+    .depoimento-author {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    }
+
+    .author-avatar {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--secondary), var(--accent));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.8em;
+    color: white;
+    font-weight: 700;
+    }
+
+    .author-info h4 {
+    font-family: 'Raleway', sans-serif;
+    font-size: 1.2em;
+    font-weight: 700;
+    color: var(--primary);
+    margin-bottom: 5px;
+    }
+
+    .author-info p {
+    font-size: 0.95em;
+    color: #999;
+    }
+
+    .depoimento-stars {
+    color: #FFD700;
+    font-size: 1.2em;
+    margin-top: 10px;
+    }
+
+    /* Formulário Section */
+    .formulario-section {
+    padding: 120px 60px;
+    background: white;
+    position: relative;
+    }
+
+    .form-container {
+    max-width: 900px;
+    margin: 0 auto;
+    background: linear-gradient(135deg, var(--light) 0%, white 100%);
+    padding: 70px 60px;
+    border-radius: 40px;
+    box-shadow: 0 30px 90px rgba(147, 31, 50, 0.15);
+    position: relative;
+    overflow: hidden;
+    }
+
+    .form-container::before {
+    content: '💋';
+    position: absolute;
+    font-size: 250px;
+    opacity: 0.03;
+    bottom: -60px;
+    right: -60px;
+    animation: float 6s ease-in-out infinite;
+    }
+
+    @keyframes float {
+    0%, 100% { transform: translateY(0) rotate(0deg); }
+    50% { transform: translateY(-25px) rotate(12deg); }
+    }
+
+    .form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    position: relative;
+    z-index: 2;
+    }
+
+    .form-group {
+    margin-bottom: 0;
+    }
+
+    .form-group.full-width {
+    grid-column: 1 / -1;
+    }
+
+    .form-label {
+    display: block;
+    font-family: 'Raleway', sans-serif;
+    font-weight: 700;
+    color: var(--primary);
+    margin-bottom: 12px;
+    font-size: 1.05em;
+    letter-spacing: 0.5px;
+    }
+
+    .form-input,
+    .form-select,
+    .form-textarea {
+    width: 100%;
+    padding: 18px 25px;
+    border: 2px solid var(--accent);
+    border-radius: 15px;
+    font-size: 1em;
+    font-family: 'Poppins', sans-serif;
+    transition: all 0.3s ease;
+    background: white;
+    }
+
+    .form-textarea {
+    min-height: 120px;
+    resize: vertical;
+    }
+
+    .form-input:focus,
+    .form-select:focus,
+    .form-textarea:focus {
+    outline: none;
+    border-color: var(--secondary);
+    box-shadow: 0 0 0 4px rgba(212, 66, 107, 0.1);
+    transform: translateY(-2px);
+    }
+
+    .form-submit {
+    grid-column: 1 / -1;
+    width: 100%;
+    padding: 25px;
+    background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+    color: white;
+    border: none;
+    border-radius: 60px;
+    font-size: 1.4em;
+    font-weight: 800;
+    font-family: 'Raleway', sans-serif;
+    cursor: pointer;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    box-shadow: 0 15px 40px rgba(147, 31, 50, 0.3);
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    margin-top: 20px;
+    }
+
+    .form-submit:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 60px rgba(147, 31, 50, 0.4);
+    }
+
+    /* Footer Premium */
+    .footer {
+    background: var(--dark);
+    color: white;
+    padding: 80px 60px 40px;
+    }
+
+    .footer-content {
+    max-width: 1400px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 60px;
+    margin-bottom: 60px;
+    }
+
+    .footer-brand {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    }
+
+    .footer-logo {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    }
+
+    .footer-logo-img {
+    width: 70px;
+    height: 70px;
+    object-fit: contain;
+    filter: brightness(0) invert(1);
+    }
+
+    .footer-brand-text {
+    font-family: 'Raleway', sans-serif;
+    font-weight: 900;
+    font-size: 2em;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    }
+
+    .footer-tagline {
+    font-size: 1.15em;
+    font-weight: 300;
+    opacity: 0.85;
+    line-height: 1.7;
+    }
+
+    .footer-social {
+    display: flex;
+    gap: 20px;
+    margin-top: 25px;
+    }
+
+    .footer-social a {
+    width: 55px;
+    height: 55px;
+    background: rgba(255,255,255,0.1);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 1.4em;
+    transition: all 0.3s ease;
+    }
+
+    .footer-social a:hover {
+    background: var(--secondary);
+    transform: translateY(-5px);
+    }
+
+    .footer-section h4 {
+    font-family: 'Raleway', sans-serif;
+    font-size: 1.4em;
+    font-weight: 800;
+    margin-bottom: 25px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    }
+
+    .footer-links {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    }
+
+    .footer-links a {
+    color: rgba(255,255,255,0.7);
+    text-decoration: none;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 1.05em;
+    }
+
+    .footer-links a:hover {
+    color: var(--accent);
+    padding-left: 12px;
+    }
+
+    .footer-bottom {
+    text-align: center;
+    padding-top: 50px;
+    border-top: 1px solid rgba(255,255,255,0.1);
+    font-size: 1em;
+    opacity: 0.7;
+    }
+
+    /* Responsive */
+    @media (max-width: 1200px) {
+    .sobre-section {
+    grid-template-columns: 1fr;
+    }
+
+    .sobre-image {
+    min-height: 400px;
+    }
+
+    .experiencias-grid {
+    grid-template-columns: 1fr;
+    }
+
+    .steps-grid {
+    grid-template-columns: repeat(2, 1fr);
+    }
+
+    .depoimentos-grid {
+    grid-template-columns: 1fr;
+    }
+
+    .footer-content {
+    grid-template-columns: 1fr 1fr;
+    }
+    }
+
+    @media (max-width: 768px) {
+    .navbar {
+    padding: 15px 25px;
+    }
+
+    .nav-brand-text {
+    font-size: 1.2em;
+    }
+
+    .nav-logo-img {
+    width: 45px;
+    height: 45px;
+    }
+
+    .nav-cta {
+    display: none;
+    }
+
+    .hero h1 {
+    font-size: 2.8em;
+    }
+
+    .hero-subtitle {
+    font-size: 1.3em;
+    }
+
+    .hero-cta-group {
+    flex-direction: column;
+    }
+
+    .sobre-content {
+    padding: 60px 30px;
+    }
+
+    .sobre-content h2 {
+    font-size: 2.5em;
+    }
+
+    .sobre-stats {
+    grid-template-columns: 1fr;
+    }
+
+    .experiencias-section {
+    padding: 80px 30px;
+    }
+
+    .section-header h2 {
+    font-size: 2.5em;
+    }
+
+    .steps-grid {
+    grid-template-columns: 1fr;
+    }
+
+    .form-container {
+    padding: 50px 30px;
+    }
+
+    .form-grid {
+    grid-template-columns: 1fr;
+    }
+
+    .footer-content {
+    grid-template-columns: 1fr;
+    text-align: center;
+    }
+
+    .footer-social {
+    justify-content: center;
+    }
+
+    .footer-logo {
+    justify-content: center;
+    }
+    }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+    <a href="#" class="nav-brand">
+    <img src="data:image/png;base64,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" alt="IV Sensual Boutique" class="nav-logo-img">
+    <span class="nav-brand-text">IV Sensual</span>
+    </a>
+    <div class="nav-actions">
+    <a href="#formulario" class="nav-cta">Reserve Agora</a>
+    <div class="nav-social">
+    <a href="https://instagram.com/ivsensual" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+    <i class="fab fa-instagram"></i>
+    </a>
+    <a href="https://wa.me/5521983485037" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+    </a>
+    </div>
+    </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+    <div class="hero-content">
+    <div class="hero-badge">
+    <span class="emoji-badge">✨</span>
+    Experiências Exclusivas
+    </div>
+    <h1>Celebre Momentos Especiais com Elegância e Diversão</h1>
+    <p class="hero-subtitle">Transforme seu Chá de Lingerie em uma experiência inesquecível de autoconfiança, empoderamento e pura alegria</p>
+    <div class="hero-cta-group">
+    <a href="#formulario" class="hero-cta">
+    <span>Organize Meu Chá Agora</span>
+    <i class="fas fa-arrow-right"></i>
+    </a>
+    <a href="#experiencias" class="hero-cta secondary">
+    <span>Conhecer Experiências</span>
+    </a>
+    </div>
+    </div>
+    </section>
+
+    <!-- Instagram CTA -->
+    <section class="instagram-section">
+    <div class="instagram-content">
+    <div class="instagram-icon">
+    <i class="fab fa-instagram"></i>
+    </div>
+    <h2>Siga Nossa Jornada</h2>
+    <p>Acompanhe eventos incríveis, dicas de sensualidade e muito mais!</p>
+    <div class="instagram-handle">@IVSENSUAL</div>
+    <a href="https://instagram.com/ivsensual" target="_blank" rel="noopener noreferrer" class="instagram-cta">
+    <i class="fab fa-instagram"></i>
+    <span>Seguir Agora</span>
+    </a>
+    </div>
+    </section>
+
+    <!-- Sobre Section -->
+    <section class="sobre-section" id="sobre">
+    <div class="sobre-image"></div>
+    <div class="sobre-content">
+    <div class="section-label">
+    <span class="emoji-label">💋</span>
+    Sobre Nós
+    </div>
+    <h2>Mais que Lingerie, Uma Experiência de Empoderamento</h2>
+    <p><strong>Fundada em 2008</strong>, a IV Sensual Boutique traz <strong>17 anos de experiência e autoridade no setor</strong>, sendo referência em celebrações que vão além do tradicional.</p>
+    <p>Acreditamos que cada mulher merece celebrar sua sensualidade com elegância, diversão e autoconfiança.</p>
+    <p>Criamos experiências personalizadas que vão além do tradicional Chá de Lingerie, oferecendo momentos memoráveis de conexão, risadas e descobertas.</p>
+    <div class="sobre-stats">
+    <div class="stat-item">
+    <span class="stat-number">135K+</span>
+    <span class="stat-label">Clientes Atendidos</span>
+    </div>
+    <div class="stat-item">
+    <span class="stat-number">⭐⭐⭐⭐⭐</span>
+    <span class="stat-label">Empresa 5 Estrelas</span>
+    </div>
+    <div class="stat-item">
+    <span class="stat-number">100%</span>
+    <span class="stat-label">Discrição</span>
+    </div>
+    </div>
+    </div>
+    </section>
+
+    <!-- Experiências Section -->
+    <section class="experiencias-section" id="experiencias">
+    <div class="section-header">
+    <div class="section-label">
+    <span class="emoji-label">💖</span>
+    Nossas Experiências
+    </div>
+    <h2>Escolha Sua Celebração Perfeita</h2>
+    <p>Três formas únicas de celebrar sua sensualidade com sofisticação e diversão</p>
+    </div>
+
+    <div class="experiencias-grid">
+    <!-- Card 1 -->
+    <div class="exp-card">
+    <div class="exp-card-image" style="background-image: url('https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=800&q=80');">
+    <div class="exp-card-icon">📱</div>
+    </div>
+    <div class="exp-card-body">
+    <h3 class="exp-card-title">Lista Digital</h3>
+    <p class="exp-card-description">Perfeito para quem busca conveniência e privacidade, ou tem amigas e familiares distantes.</p>
+    <ul class="exp-card-features">
+    <li>Lista de desejos personalizada exclusiva</li>
+    <li>10% de desconto para todas as convidadas</li>
+    <li>Embalagem de luxo premium</li>
+    <li>Brinde especial exclusivo da boutique</li>
+    <li>Entrega discreta e elegante</li>
+    </ul>
+    </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="exp-card">
+    <div class="exp-card-image" style="background-image: url('https://images.unsplash.com/photo-1511578194003-00c80e42dc9b?w=800&q=80');">
+    <div class="exp-card-icon">✨</div>
+    </div>
+    <div class="exp-card-body">
+    <h3 class="exp-card-title">Experiência VIP</h3>
+    <p class="exp-card-description">Uma experiência luxuosa e exclusiva. Feche nossa boutique só para você e suas amigas!</p>
+    <ul class="exp-card-features">
+    <li>Boutique exclusiva por 2 horas</li>
+    <li>Até 10 convidadas VIP</li>
+    <li>Espumante premium incluso</li>
+    <li>Consultora de estilo sensual dedicada</li>
+    <li>Presente exclusivo para a anfitriã</li>
+    </ul>
+    </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="exp-card">
+    <div class="exp-card-image" style="background-image: url('https://images.unsplash.com/photo-1464047736614-af63643285bf?w=800&q=80');">
+    <div class="exp-card-icon">🏠</div>
+    </div>
+    <div class="exp-card-body">
+    <h3 class="exp-card-title">Consultoria Premium</h3>
+    <p class="exp-card-description">A experiência completa: entretenimento, diversão e educação. Levamos a boutique até você!</p>
+    <ul class="exp-card-features">
+    <li>Expert em Bem-Estar Íntimo dedicada</li>
+    <li>2 horas de evento completo e personalizado</li>
+    <li>Palestras educativas sobre sensualidade</li>
+    <li>Brincadeiras dinâmicas e divertidas</li>
+    <li>Demonstração de produtos exclusivos</li>
+    </ul>
+    </div>
+    </div>
+    </div>
+    </section>
+
+    <!-- Como Funciona -->
+    <section class="como-funciona">
+    <div class="section-header">
+    <div class="section-label" style="background: rgba(255,255,255,0.25);">
+    <span class="emoji-label">🌸</span>
+    Processo
+    </div>
+    <h2 style="color: white;">Como Funciona</h2>
+    <p style="color: rgba(255,255,255,0.9);">Simples, rápido e totalmente personalizado para você</p>
+    </div>
+
+    <div class="steps-grid">
+    <div class="step-item">
+    <div class="step-number">1</div>
+    <h4 class="step-title">Reserve</h4>
+    <p class="step-description">Preencha o formulário e escolha sua experiência ideal</p>
+    </div>
+    <div class="step-item">
+    <div class="step-number">2</div>
+    <h4 class="step-title">Personalize</h4>
+    <p class="step-description">Nossa equipe entra em contato para ajustar cada detalhe</p>
+    </div>
+    <div class="step-item">
+    <div class="step-number">3</div>
+    <h4 class="step-title">Celebre</h4>
+    <p class="step-description">Aproveite uma experiência inesquecível com suas amigas</p>
+    </div>
+    <div class="step-item">
+    <div class="step-number">4</div>
+    <h4 class="step-title">Encante-se</h4>
+    <p class="step-description">Receba seus presentes e leve memórias para sempre</p>
+    </div>
+    </div>
+    </section>
+
+    <!-- Depoimentos -->
+    <section class="depoimentos-section" id="depoimentos">
+    <div class="section-header">
+    <div class="section-label">
+    <span class="emoji-label">💬</span>
+    Depoimentos
+    </div>
+    <h2>O Que Nossas Clientes Dizem</h2>
+    <p>Experiências reais de mulheres que celebraram conosco</p>
+    </div>
+
+    <div class="depoimentos-grid">
+    <div class="depoimento-card">
+    <div class="depoimento-quote">"</div>
+    <p class="depoimento-text">Foi simplesmente perfeito! A consultora foi incrível, as brincadeiras foram divertidíssimas e minhas amigas amaram cada momento. Recomendo demais!</p>
+    <div class="depoimento-author">
+    <div class="author-avatar">M</div>
+    <div class="author-info">
+    <h4>Mariana Silva</h4>
+    <p>Noiva - Experiência VIP</p>
+    <div class="depoimento-stars">★★★★★</div>
+    </div>
+    </div>
+    </div>
+
+    <div class="depoimento-card">
+    <div class="depoimento-quote">"</div>
+    <p class="depoimento-text">A experiência em casa foi maravilhosa! A expert trouxe uma energia incrível, nos ensinou muito e ainda nos divertimos demais. Valeu cada centavo!</p>
+    <div class="depoimento-author">
+    <div class="author-avatar">J</div>
+    <div class="author-info">
+    <h4>Juliana Costa</h4>
+    <p>Aniversariante - Consultoria Premium</p>
+    <div class="depoimento-stars">★★★★★</div>
+    </div>
+    </div>
+    </div>
+
+    <div class="depoimento-card">
+    <div class="depoimento-quote">"</div>
+    <p class="depoimento-text">A Lista Digital foi perfeita para mim! Minhas amigas estão espalhadas pelo Brasil e todas conseguiram participar. Os produtos são lindos e a entrega foi impecável!</p>
+    <div class="depoimento-author">
+    <div class="author-avatar">C</div>
+    <div class="author-info">
+    <h4>Camila Oliveira</h4>
+    <p>Noiva - Lista Digital</p>
+    <div class="depoimento-stars">★★★★★</div>
+    </div>
+    </div>
+    </div>
+    </div>
+    </section>
+
+    <!-- Formulário -->
+    <section class="formulario-section" id="formulario">
+    <div class="section-header">
+    <div class="section-label">
+    <span class="emoji-label">💌</span>
+    Reserve Agora
+    </div>
+    <h2>Reserve Sua Experiência</h2>
+    <p>Preencha o formulário e nossa equipe entrará em contato via WhatsApp para personalizar cada detalhe</p>
+    </div>
+
+    <div class="form-container">
+    <form id="chaForm">
+    <div class="form-grid">
+    <div class="form-group">
+    <label class="form-label" for="nome">Nome Completo *</label>
+    <input type="text" id="nome" name="nome" class="form-input" required>
+    </div>
+
+    <div class="form-group">
+    <label class="form-label" for="email">Email *</label>
+    <input type="email" id="email" name="email" class="form-input" required>
+    </div>
+
+    <div class="form-group">
+    <label class="form-label" for="telefone">Telefone (WhatsApp) *</label>
+    <input type="tel" id="telefone" name="telefone" class="form-input" placeholder="(21) 98765-4321" required>
+    </div>
+
+    <div class="form-group">
+    <label class="form-label" for="proposta">Experiência de Interesse *</label>
+    <select id="proposta" name="proposta" class="form-select" required>
+    <option value="">Selecione uma experiência</option>
+    <option value="Lista Digital">📱 Lista Digital</option>
+    <option value="Experiência VIP na Boutique">✨ Experiência VIP na Boutique</option>
+    <option value="Consultoria Premium em Casa">🏠 Consultoria Premium em Casa</option>
+    </select>
+    </div>
+
+    <div class="form-group full-width">
+    <label class="form-label" for="mensagem">Mensagem (opcional)</label>
+    <textarea id="mensagem" name="mensagem" class="form-textarea" placeholder="Conte-nos mais sobre seu evento, data desejada, número de convidadas, etc."></textarea>
+    </div>
+
+    <button type="submit" class="form-submit">
+    Enviar pelo WhatsApp 💋
+    </button>
+    </div>
+    </form>
+    </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+    <div class="footer-content">
+    <div class="footer-brand">
+    <div class="footer-logo">
+    <img src="data:image/png;base64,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" alt="IV Sensual Boutique" class="footer-logo-img">
+    <span class="footer-brand-text">IV Sensual</span>
+    </div>
+    <p class="footer-tagline">Desde 2008 transformando celebrações em experiências inesquecíveis de sensualidade, empoderamento e diversão</p>
+    <div class="footer-social">
+    <a href="https://instagram.com/ivsensual" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+    <i class="fab fa-instagram"></i>
+    </a>
+    <a href="https://wa.me/5521983485037" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+    </a>
+    <a href="mailto:contato.ivboutique@gmail.com" aria-label="Email">
+    <i class="fas fa-envelope"></i>
+    </a>
+    </div>
+    </div>
+
+    <div class="footer-section">
+    <h4>Contato</h4>
+    <ul class="footer-links">
+    <li>
+    <a href="mailto:contato.ivboutique@gmail.com">
+    <i class="fas fa-envelope"></i>
+    contato.ivboutique@gmail.com
+    </a>
+    </li>
+    <li>
+    <a href="https://wa.me/5521983485037" target="_blank" rel="noopener noreferrer">
+    <i class="fab fa-whatsapp"></i>
+    (21) 98348-5037
+    </a>
+    </li>
+    <li>
+    <a href="https://instagram.com/ivsensual" target="_blank" rel="noopener noreferrer">
+    <i class="fab fa-instagram"></i>
+    @IVSENSUAL
+    </a>
+    </li>
+    </ul>
+    </div>
+
+    <div class="footer-section">
+    <h4>Experiências</h4>
+    <ul class="footer-links">
+    <li><a href="#experiencias">📱 Lista Digital</a></li>
+    <li><a href="#experiencias">✨ Experiência VIP</a></li>
+    <li><a href="#experiencias">🏠 Consultoria Premium</a></li>
+    </ul>
+    </div>
+
+    <div class="footer-section">
+    <h4>Links Rápidos</h4>
+    <ul class="footer-links">
+    <li><a href="https://iv-boutique.smartpos.app/" target="_blank" rel="noopener noreferrer">🛍️ Nossa Loja Online</a></li>
+    <li><a href="https://www.google.com/maps/place/IV+SENSUAL+BOUTIQUE+-+SEXSHOP+ALC%C3%82NTARA/@-22.8065437,-43.0543608,17z" target="_blank" rel="noopener noreferrer">📍 Como Chegar</a></li>
+    <li><a href="https://www.google.com/search?q=IV+SENSUAL+BOUTIQUE" target="_blank" rel="noopener noreferrer">⭐ Avaliações Google</a></li>
+    <li><a href="#formulario">💌 Reserve Agora</a></li>
+    </ul>
+    </div>
+    </div>
+
+    <div class="footer-bottom">
+    <p>© 2025 IV Sensual Boutique - Todos os direitos reservados | Fundada em 2008 - 17 anos de excelência</p>
+    </div>
+    </footer>
+
+    <script>
+    // Navbar scroll effect
+    window.addEventListener('scroll', function() {
+    const navbar = document.getElementById('navbar');
+    if (window.scrollY > 50) {
+    navbar.classList.add('scrolled');
+    } else {
+    navbar.classList.remove('scrolled');
+    }
+    });
+
+    // Form submission - APENAS WHATSAPP
+    document.getElementById('chaForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+
+    const nome = document.getElementById('nome').value;
+    const email = document.getElementById('email').value;
+    const telefone = document.getElementById('telefone').value;
+    const proposta = document.getElementById('proposta').value;
+    const mensagem = document.getElementById('mensagem').value;
+
+    // Mensagem WhatsApp formatada
+    let mensagemWhatsApp = `Olá! 💋 Gostaria de organizar meu Chá de Lingerie!
+
+📝 *Meus dados:*
+━━━━━━━━━━━━━━
+• *Nome:* ${nome}
+• *Email:* ${email}
+• *Telefone:* ${telefone}
+• *Experiência Escolhida:* ${proposta}`;
+
+    if (mensagem && mensagem.trim() !== '') {
+    mensagemWhatsApp += `\n• *Mensagem:* ${mensagem}`;
+    }
+
+    mensagemWhatsApp += `\n\nAguardo retorno! 🌸✨`;
+
+    // Abrir WhatsApp
+    const whatsappLink = `https://wa.me/5521983485037?text=${encodeURIComponent(mensagemWhatsApp)}`;
+    window.open(whatsappLink, '_blank');
+
+    // Limpar formulário
+    this.reset();
+
+    // Mensagem de sucesso
+    alert('✅ Perfeito! Estamos abrindo seu WhatsApp com o resumo do pedido. Nossa equipe responderá em breve! 💋');
+    });
+
+    // Smooth scroll para links internos
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+    e.preventDefault();
+    const target = document.querySelector(this.getAttribute('href'));
+    if (target) {
+    target.scrollIntoView({
+    behavior: 'smooth',
+    block: 'start'
+    });
+    }
+    });
+    });
+    </script>
+</body>
+</html>
